@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #cfd9df, #e2ebf0);
+}
+
+.container{
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.card{
+  background: rgb(192, 239, 220);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+}
+
+
+
+.item button {
+  border: none;
+  background: rgb(255, 255, 255);
+  color: rgb(211, 208, 208);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #285c2a;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-busqueda {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.item:hover {
+  color:rgb(255, 255, 255);
+  background: rgb(61, 61, 61);
+}
+
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  background-color: #ecf0f1;
+  color: #3498db;
+
+}
